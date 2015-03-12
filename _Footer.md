@@ -8,7 +8,7 @@ DETAILS OF WORKSHOP
 
 3.arduino processing :processing is a cool software it adds visual effects for the hardware
 
-TALK
+TALK:
 IOT( internet of things)is a leading innovation in electronics .We can do cool IOT project using Arduino.Talk will take one hour.
 
 See you @RIT
